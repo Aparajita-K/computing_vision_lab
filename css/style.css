@@ -256,3 +256,17 @@ a.card:hover { text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,.08); } 
 .placeholder { border: 2px dashed var(--line); border-radius: 4px; padding: 26px; color: var(--muted); text-align: center; }
 @media (max-width: 980px) { .proj { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .banner h1 { font-size: 1.6rem; } .proj .meta { grid-template-columns: 1fr; } }
+.avatar img ~ span { display: none; }
+
+/* Footer with IIT (BHU) campus photo in the background */
+.footer {
+  position: relative;
+  background-color: #2e2d29;
+  background-image:
+    linear-gradient(180deg, rgba(46,45,41,.90) 0%, rgba(60,22,24,.86) 100%),
+    url("../images/campus.jpg");
+  background-size: cover;
+  background-position: center 35%;
+}
+.footer .wrap { padding-top: 64px; padding-bottom: 52px; }
+.footer .campus-note { display: block; margin-top: 14px; font-size: .8rem; color: #cfc8bd; font-style: italic; }
