@@ -23,38 +23,67 @@
     <div class="wrap">
       <div class="section-title"><h2>Research Projects</h2></div>
 
-      <div class="project">
-        <h3>PralayMap: A Divergence Guided Diffusion-Convolution Framework for Flood Inundation Mapping</h3>
-        <div class="meta"><span><b>Funder:</b> ANRF, Prime Minister Early Career Research Grant</span><span><b>Period:</b> Apr 2024 – Mar 2027</span><span><b>Amount:</b> ₹70.92 lakh</span><span class="role-pi"><b>Role:</b> PI</span></div>
-      </div>
-      <div class="project">
-        <h3>FloodTrace: Noise-Calibrated Generalized Diffusion Model for Flood Extent Mapping using Remote Sensing</h3>
-        <div class="meta"><span><b>Funder:</b> IIT (BHU) Varanasi</span><span><b>Period:</b> Jan 2026 – Mar 2027</span><span><b>Amount:</b> ₹25 lakh</span><span class="role-pi"><b>Role:</b> PI</span></div>
-      </div>
-      <div class="project">
-        <h3>Qu-GEN: A Versatile Quanvolutional Neural Network Library for Enhanced Image Analysis on Quantum Computers</h3>
-        <div class="meta"><span><b>Funder:</b> National Quantum Mission, DST</span><span><b>Period:</b> Apr 2024 – Mar 2027</span><span><b>Amount:</b> ₹1.87 crore</span><span><b>Role:</b> Co-PI</span></div>
-      </div>
-      <div class="project">
-        <h3>Validation of siRNA-Polymeric Nanomedicine for TNBC Therapy: Data Analytic Based Patient Derived Clinical Study with PLOR Gene-targeted Treatment</h3>
-        <div class="meta"><span><b>Funder:</b> I-DAPT HUB Foundation, IIT (BHU)</span><span><b>Period:</b> Mar 2026 – Aug 2027</span><span><b>Amount:</b> ₹14.96 lakh</span><span><b>Role:</b> Co-PI</span></div>
-      </div>
-      <div class="project">
-        <h3>Developing a Soil Health Monitoring System Using IoT and AI to Ensure Sustainable Farming</h3>
-        <div class="meta"><span><b>Funder:</b> Coforge</span><span><b>Period:</b> Jul 2025 – Jun 2028</span><span><b>Amount:</b> ₹8.4 lakh</span><span><b>Role:</b> Co-PI</span></div>
-      </div>
-      <div class="project">
-        <h3>Developing Multi-view Machine Learning Approaches in Healthcare AI to Decode Cancer Complexity</h3>
-        <div class="meta"><span><b>Funder:</b> IIT Roorkee</span><span><b>Period:</b> Apr 2024 – Jun 2025</span><span><b>Amount:</b> ₹17.5 lakh</span><span class="role-pi"><b>Role:</b> PI</span></div>
-      </div>
+      <article class="proj wide" id="qugen">
+        <figure><a href="images/projects/qugen.jpg"><img src="images/projects/qugen.jpg" alt="QuGEN poster: Can quantum computers see what classical computers miss?" loading="lazy"></a><figcaption>QuGEN overview: applications in cancer imaging and Earth observation, quantum convolutional neural networks, and the Qu-GEN quantum image processing library.</figcaption></figure>
+        <div>
+          <span class="kicker">National Quantum Mission · Co-PI</span>
+          <h3 style="font-size:1.5rem">Qu-GEN: A Versatile Quanvolutional Neural Network Library for Enhanced Image Analysis on Quantum Computers</h3>
+          <p><em>Can quantum computers see what classical computers miss?</em> Qu-GEN builds <strong>quantum convolutional neural networks</strong>, in which parameterized quantum circuits perform convolution and pooling, and couples them with classical deep learning. The aim is to capture richer spatial, spectral and structural context than classical features alone.</p>
+          <p>The project targets two applications: <strong>cancer imaging and grading</strong> (separating tumour core from invasive margin in histopathology to support treatment planning) and <strong>Earth observation</strong> (satellite-based flood mapping and land-use patterns, with quantum-enhanced preservation of spectral-spatial information). The main output is the open <strong>Qu-GEN quantum image processing library</strong> of parameterized circuits and quantum-classical vision modules.</p>
+          <dl class="meta"><dt>Funder</dt><dd>National Quantum Mission, Department of Science and Technology (DST)</dd><dt>Partners</dt><dd>IIT (ISM) Dhanbad, IIT (BHU) Varanasi, IIT Roorkee</dd><dt>Investigators</dt><dd>Prof. Partha Pratim Roy, Dr. Aparajita Khan, Dr. Pradumn Pandey</dd><dt>Period</dt><dd>Apr 2024 – Mar 2027</dd><dt>Amount</dt><dd>₹1.87 crore</dd><dt>Lab members</dt><dd><a href="team.html">Shivam Gupta, Gaurav Rawat</a></dd></dl>
+        </div>
+      </article>
 
-      <div class="section-title" style="margin-top:48px"><h2>Consultancy Projects</h2></div>
+      <article class="proj" id="pralaymap">
+        <figure><img src="images/projects/pralaymap.jpg" alt="PralayMap framework diagram" loading="lazy"><figcaption>PralayMap: joint diffusion-convolution network for flood-inundation mapping.</figcaption></figure>
+        <div>
+          <span class="kicker">ANRF PM Early Career Research Grant · PI</span>
+          <h3 style="font-size:1.4rem">PralayMap: A Divergence Guided Diffusion-Convolution Framework for Flood Inundation Mapping</h3>
+          <p>India is among the most flood-affected countries in the world. PralayMap develops reliable flood maps by fusing Sentinel-1 radar and Sentinel-2 optical imagery, using a denoising diffusion process inside a segmentation network and a divergence-based loss to handle speckle noise and cloud cover. The project also curates a flood dataset for Indian river basins.</p>
+          <p>Key output: <a href="paper-tgrs-2026-flood.html">Agarwal, Balasubramanian &amp; Khan, IEEE TGRS 2026</a> (<a href="https://doi.org/10.1109/TGRS.2026.3694397">publisher</a>) and <a href="https://doi.org/10.1109/IGARSS55030.2025.11242749">IGARSS 2025</a>.</p>
+          <dl class="meta"><dt>Funder</dt><dd>Anusandhan National Research Foundation (ANRF), Prime Minister Early Career Research Grant</dd><dt>Period</dt><dd>Apr 2024 – Mar 2027</dd><dt>Amount</dt><dd>₹70.92 lakh</dd><dt>Role</dt><dd>Principal Investigator</dd></dl>
+        </div>
+      </article>
+
+      <article class="proj" id="floodtrace">
+        <figure><img src="images/projects/floodtrace.jpg" alt="Flood map visualizations" loading="lazy"><figcaption>From noisy SAR input to the predicted flood map (FloodTrace proposal).</figcaption></figure>
+        <div>
+          <span class="kicker">IIT (BHU) Seed Grant · PI</span>
+          <h3 style="font-size:1.4rem">FloodTrace: Noise-Calibrated Generalized Diffusion Model for Flood Extent Mapping using Remote Sensing</h3>
+          <p>FloodTrace extends diffusion-based flood mapping beyond Gaussian noise. It models the real, non-Gaussian noise of SAR imagery with generalized noise distributions, calibrates the diffusion process accordingly, and benchmarks the resulting flood-extent maps on Indian and global flood events.</p>
+          <dl class="meta"><dt>Funder</dt><dd>Indian Institute of Technology (BHU) Varanasi</dd><dt>Period</dt><dd>Jan 2026 – Mar 2027</dd><dt>Amount</dt><dd>₹25 lakh</dd><dt>Role</dt><dd>Principal Investigator</dd></dl>
+        </div>
+      </article>
+
+      <article class="proj" id="soil">
+        <figure><img src="images/projects/coforge-soil.jpg" alt="Soil property maps" loading="lazy"><figcaption>Soil property maps (sand, silt, organic matter, pH) used for soil-health modelling.</figcaption></figure>
+        <div>
+          <span class="kicker">Coforge · Co-PI</span>
+          <h3 style="font-size:1.4rem">Developing a Soil Health Monitoring System Using IoT and AI to Ensure Sustainable Farming</h3>
+          <p>This project combines IoT sensing with machine learning to predict soil-health indicators. Large soil databases (WoSIS, Harmonized World Soil Database, OpenLandMap) are curated for India and used to train models that estimate soil properties and a soil-health index to guide sustainable farming.</p>
+          <dl class="meta"><dt>Funder</dt><dd>Coforge</dd><dt>Period</dt><dd>Jul 2025 – Jun 2028</dd><dt>Amount</dt><dd>₹8.4 lakh</dd><dt>Role</dt><dd>Co-PI</dd></dl>
+        </div>
+      </article>
+
+      <article class="proj" id="iitr-cancer">
+        <figure><img src="images/pubs/2025_jco_cci.jpg" alt="Clinical NLP pipeline" loading="lazy"><figcaption>Multi-view healthcare AI: combining clinical text and structured data (<a href="paper-jco-cci-2025-ct-indication.html">JCO CCI 2025</a>).</figcaption></figure>
+        <div>
+          <span class="kicker">IIT Roorkee · PI</span>
+          <h3 style="font-size:1.4rem">Developing Multi-view Machine Learning Approaches in Healthcare AI to Decode Cancer Complexity</h3>
+          <p>This project developed multi-view learning methods that integrate clinical notes, imaging reports, structured EHR data and omics profiles to study cancer progression and outcomes. Related outputs include <a href="paper-npj-2025-llm-smoking.html">npj Digital Medicine 2025</a> (<a href="https://doi.org/10.1038/s41746-025-02009-y">publisher</a>) and <a href="paper-tetci-2025-riemannian.html">IEEE TETCI 2025</a> (<a href="https://doi.org/10.1109/TETCI.2024.3406704">publisher</a>).</p>
+          <dl class="meta"><dt>Funder</dt><dd>Indian Institute of Technology Roorkee</dd><dt>Period</dt><dd>Apr 2024 – Jun 2025</dd><dt>Amount</dt><dd>₹17.5 lakh</dd><dt>Role</dt><dd>Principal Investigator</dd></dl>
+        </div>
+      </article>
+
+      <div class="section-title" style="margin-top:40px"><h2>Consultancy Projects</h2></div>
       <div class="project">
         <h3>Design &amp; Development of an Artificial Intelligence Based Intelligent Flight Debrief System (AI-FDS)</h3>
+        <p>AI tools for analysing flight data to support pilot debriefing.</p>
         <div class="meta"><span><b>Client:</b> MCSRDC, Hindustan Aeronautics Limited, Bangalore</span><span><b>Period:</b> Aug 2026 – May 2027</span><span><b>Value:</b> ₹1.63 crore</span><span><b>Role:</b> Co-PI (IIT BHU); Lead PI: Prof. Andallib Tariq, IIT Roorkee</span></div>
       </div>
       <div class="project">
         <h3>Design &amp; Development of an Artificial Intelligence Based Automatic Training Assessment System</h3>
+        <p>AI-based assessment of pilot training sorties from flight parameters.</p>
         <div class="meta"><span><b>Client:</b> MCSRDC, Hindustan Aeronautics Limited</span><span><b>Period:</b> Feb 2026 – Jul 2026</span><span><b>Value:</b> ₹97.94 lakh</span><span><b>Role:</b> Co-PI</span></div>
       </div>
     </div>

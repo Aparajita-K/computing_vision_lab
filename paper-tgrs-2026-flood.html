@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IEEE TGRS 2026 – Divergence Guided Joint Diffusion-Convolution Network for Mu | Computing &amp; Vision Lab, IIT (BHU) Varanasi</title>
+<meta name="description" content="Divergence Guided Joint Diffusion-Convolution Network for Multimodal Flood Inundation Mapping">
+<link rel="icon" href="images/iitbhu-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="banner"><div class="wrap">
+    <h1>Divergence Guided Joint Diffusion-Convolution Network for Multimodal Flood Inundation Mapping</h1>
+    <p>IEEE TGRS 2026</p>
+  </div></section>
+  <section class="section">
+    <div class="wrap">
+      <p class="paper-meta"><span class="authors">Ankita Agarwal, R. Balasubramanian, and <b>Aparajita Khan</b></span><br><em><a href="https://doi.org/10.1109/TGRS.2026.3694397">IEEE Transactions on Geoscience and Remote Sensing, vol. 64, 2026</a></em></p>
+      <div class="btns"><a class="btn btn-solid" href="https://doi.org/10.1109/TGRS.2026.3694397">Read the paper (official publisher)</a><a class="btn btn-outline" href="publications.html">All publications</a></div>
+      <figure class="paper-fig"><a href="https://doi.org/10.1109/TGRS.2026.3694397"><img src="images/pubs/2026_tgrs_ankita.jpg" alt="Figure from the paper"></a><figcaption>Overview of the proposed framework: Sentinel-1 SAR and Sentinel-2 optical images are fused, passed through a forward diffusion (noise) process, denoised by a diffusion U-Net and segmented into a flood map. Figure from <a href="https://doi.org/10.1109/TGRS.2026.3694397">IEEE TGRS 2026</a>.</figcaption></figure>
+      <div class="two-col">
+        <div><h2>Overview</h2><p>Accurate flood-inundation maps are vital for disaster response, but a single satellite modality often fails: optical images are blocked by clouds, while radar (SAR) images are corrupted by speckle noise. This work fuses <strong>Sentinel-1 SAR</strong> and <strong>Sentinel-2 optical</strong> imagery in a diffusion-regularized segmentation framework.</p>
+<p>Noise is explicitly injected into the fused input and progressively removed along a learned denoising trajectory, and a convolutional segmentation network predicts flood masks from the denoised features. Denoising and segmentation are trained jointly with a new <strong>Jensen–Shannon divergence-based contrastive loss</strong>, which pulls the prediction towards the true flood mask while pushing it away from the predicted noise.</p>
+<p>On curated Indian flood datasets and global benchmarks, the method outperforms state-of-the-art approaches across diverse regions, showing robustness to noise and strong generalization. This work underpins the lab's <a href="projects.html#pralaymap">PralayMap</a> and <a href="projects.html#floodtrace">FloodTrace</a> projects.</p></div>
+        <aside><div class="box"><h3>Key points</h3><ul><li>Multimodal SAR + optical fusion for flood mapping</li><li>Diffusion-guided denoising inside a segmentation network</li><li>Jensen–Shannon divergence contrastive loss for joint training</li><li>Validated on Indian and global flood benchmarks</li></ul></div>
+        <div class="box"><h3>Cite / access</h3><p>DOI: <a href="https://doi.org/10.1109/TGRS.2026.3694397">10.1109/TGRS.2026.3694397</a></p></div></aside>
+      </div>
+      <div class="paper-nav"><span></span><a href="research.html#highlights">All highlights</a><a href="paper-ajcp-2026-tb.html">Am. J. Clin. Pathol. 2026 &rarr;</a></div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/site.js"></script>
+</body>
+</html>
