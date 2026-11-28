@@ -1,0 +1,134 @@
+/* ==========================================================
+   "Tech" theme layer for the Computing & Vision Lab site.
+   Loaded after style.css. Colours: IIT (BHU) logo maroon,
+   deepened, fused with the logo's plum/violet.
+   Delete the <link> to theme.css in a page to go back.
+   ========================================================== */
+:root {
+  --maroon: #6e1a2b;        /* deep wine (logo maroon, darker) */
+  --maroon-dark: #3d0f1c;
+  --plum: #6a3a8c;          /* violet from the logo ring */
+  --violet: #8a5cc4;
+  --lilac: #cdb6f2;
+  --night: #120d1a;         /* near-black with violet tint */
+  --night-2: #1c1428;
+  --ink: #1d1a24;
+  --muted: #5d5868;
+  --line: #e3dfe8;
+  --sand: #f6f4f9;          /* cool off-white */
+  --serif: "Space Grotesk", "Source Sans 3", Arial, sans-serif;
+  --mono: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+  --fusion: linear-gradient(120deg, #2a0b16 0%, #4a1226 30%, #45205e 70%, #261a3f 100%);
+  --grid: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+}
+
+a { color: var(--maroon); }
+a:hover { color: var(--plum); }
+h1, h2, h3, h4 { letter-spacing: -.01em; }
+
+/* ---------- Top identity strip ---------- */
+.idbar { background: var(--night); font-family: var(--mono); font-size: .78rem; letter-spacing: .02em; }
+.idbar .inst::before { content: "~/"; color: var(--lilac); }
+.idbar .dept::before { content: "cd "; color: var(--lilac); opacity: .8; }
+
+/* ---------- Masthead ---------- */
+.brand .name { font-weight: 700; letter-spacing: -.02em; }
+.brand .sub { font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+
+/* ---------- Navigation ---------- */
+.nav { border-bottom: 0; box-shadow: 0 1px 0 var(--line); }
+.nav::after { content: ""; display: block; height: 3px; background: linear-gradient(90deg, var(--maroon), var(--plum), var(--violet)); }
+.nav li a { font-family: var(--mono); font-weight: 500; font-size: .88rem; letter-spacing: .01em; }
+.nav li a::before { content: "/"; color: var(--violet); margin-right: 2px; opacity: .7; }
+.nav li a:hover { color: var(--plum); border-bottom-color: var(--violet); }
+.nav li a[aria-current="page"] { color: var(--plum); border-bottom-color: var(--plum); }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: var(--grid), radial-gradient(circle at 85% 20%, rgba(138,92,196,.35), transparent 45%), var(--fusion);
+  background-size: 28px 28px, 28px 28px, auto, auto;
+}
+.hero .eyebrow { font-family: var(--mono); text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--lilac); font-size: .9rem; }
+.hero .eyebrow::before { content: "$ "; color: #8ff0c4; }
+.hero .eyebrow::after { content: "▌"; margin-left: 4px; color: var(--lilac); animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.hero h1 { font-size: 3rem; letter-spacing: -.03em; }
+.hero-grid { counter-reset: fig; }
+.hero-grid figure { position: relative; border: 1px solid rgba(205,182,242,.35); box-shadow: 0 0 0 4px rgba(255,255,255,.04), 0 10px 30px rgba(0,0,0,.35); counter-increment: fig; }
+.hero-grid figure::after {
+  content: "fig_0" counter(fig) ".png"; position: absolute; left: 6px; bottom: 6px;
+  font: 500 .68rem var(--mono); color: #fff; background: rgba(18,13,26,.75); padding: 2px 6px; border-radius: 3px;
+}
+.btn { font-family: var(--mono); font-weight: 600; font-size: .9rem; border-radius: 4px; }
+.btn-light { border-color: rgba(255,255,255,.7); }
+.btn-light:hover { background: #fff; color: var(--maroon-dark); }
+.btn-solid { background: linear-gradient(120deg, var(--maroon), var(--plum)); border-color: transparent; }
+.btn-solid:hover { background: linear-gradient(120deg, var(--maroon-dark), var(--maroon)); color: #fff; }
+.btn-outline { color: var(--plum); }
+
+/* ---------- Inner-page banner ---------- */
+.banner { background: var(--grid), radial-gradient(circle at 90% 0%, rgba(138,92,196,.35), transparent 50%), var(--fusion); background-size: 28px 28px, 28px 28px, auto, auto; }
+.banner h1 { letter-spacing: -.02em; }
+.banner p { font-family: var(--mono); font-size: .92rem; color: var(--lilac); opacity: 1; }
+
+/* ---------- Section headings ---------- */
+.section-title { border-bottom: 1px solid var(--line); }
+.section-title a { font-family: var(--mono); font-size: .85rem; color: var(--plum); }
+.section.alt { background: var(--sand); background-image: radial-gradient(rgba(106,58,140,.10) 1px, transparent 1px); background-size: 18px 18px; }
+
+/* ---------- Cards ---------- */
+.card { border-top: 0; border-radius: 6px; overflow: hidden; position: relative; transition: transform .15s, box-shadow .15s; }
+.card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--maroon), var(--violet)); }
+a.card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(74,18,38,.14), 0 0 0 1px rgba(138,92,196,.35); }
+.card .tag, .person .pos, .proj .kicker { font-family: var(--mono); font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--plum); }
+.card .tag::before, .proj .kicker::before { content: "#"; color: var(--violet); margin-right: 2px; }
+
+/* ---------- News, timelines ---------- */
+.news .date, .timeline .when { font-family: var(--mono); font-weight: 500; font-size: .85rem; color: var(--plum); }
+
+/* ---------- Chips & badges ---------- */
+.chips li { font-family: var(--mono); font-weight: 500; font-size: .78rem; background: #efe8f7; color: #4a2a63; border-radius: 4px; }
+.badge { font-family: var(--mono); font-weight: 500; border-color: var(--maroon); color: var(--maroon); border-radius: 4px; }
+.badge.type { border-color: var(--plum); color: var(--plum); }
+.badge.award { background: #f1d98a; border-color: #f1d98a; }
+.pub-filters button { font-family: var(--mono); font-weight: 500; font-size: .85rem; border-radius: 4px; }
+.pub-filters button[aria-pressed="true"] { background: linear-gradient(120deg, var(--maroon), var(--plum)); border-color: transparent; }
+.pub-year { font-family: var(--mono); font-weight: 600; color: var(--plum); }
+.pub-year::before { content: "## "; color: var(--violet); opacity: .6; }
+
+/* ---------- Boxes / meta panels ---------- */
+.box, .proj .meta { border-left-color: var(--plum); background: var(--sand); }
+.project { border-left-color: var(--plum); }
+.proj .meta dt { font-family: var(--mono); font-size: .85rem; color: var(--plum); }
+
+/* ---------- People ---------- */
+.avatar { background: var(--grid), var(--fusion); background-size: 14px 14px, 14px 14px, auto; font-family: var(--mono); border-radius: 6px; }
+.avatar img { border-radius: 6px; }
+.pi img { border-radius: 6px; }
+
+/* ---------- Call to action ---------- */
+.cta { background: var(--grid), var(--fusion); background-size: 28px 28px, 28px 28px, auto; border-top: 0; color: #fff; }
+.cta h2 { color: #fff; }
+.cta p { color: var(--lilac); }
+.cta .btn-solid { background: #fff; color: var(--maroon-dark); }
+.cta .btn-solid:hover { background: var(--lilac); color: var(--night); }
+
+/* ---------- Figures on paper/project pages ---------- */
+.paper-fig, .theme figure, .proj figure { border-radius: 6px; }
+.paper-nav a { font-family: var(--mono); font-weight: 500; font-size: .9rem; }
+
+/* ---------- Footer ---------- */
+.footer {
+  background-image: linear-gradient(180deg, rgba(18,13,26,.92) 0%, rgba(42,14,34,.88) 60%, rgba(38,26,63,.90) 100%), url("../images/campus.jpg");
+}
+.footer h4 { font-family: var(--mono); font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--lilac); }
+.footer h4::before { content: "> "; color: #8ff0c4; }
+.footer a { color: #e9dcff; }
+.footer-base { background: var(--night); font-family: var(--mono); font-size: .78rem; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 760px) {
+  .hero h1 { font-size: 2.1rem; }
+  .nav li a::before { content: "/"; }
+}
