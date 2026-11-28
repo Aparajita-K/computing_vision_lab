@@ -54,6 +54,7 @@
         '<li><a href="https://scholar.google.com/citations?user=2c-EW9oAAAAJ">Google Scholar</a></li>' +
         '<li><a href="https://orcid.org/0000-0003-0415-9070">ORCID</a></li>' +
         '<li><a href="https://github.com/Aparajita-K">GitHub</a></li>' +
+        '<li><a href="files/CV_AKhan.pdf">CV of Dr. Aparajita Khan (PDF)</a></li>' +
       "</ul></div>" +
     "</div></footer>" +
     '<div class="footer-base"><div class="wrap">' +

@@ -8,7 +8,7 @@
 <link rel="icon" href="images/iitbhu-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/theme.css">
 </head>
@@ -36,7 +36,7 @@
       </article>
 
       <article class="proj" id="pralaymap">
-        <figure><img src="images/projects/pralaymap.jpg" alt="PralayMap framework diagram" loading="lazy"><figcaption>PralayMap: joint diffusion-convolution network for flood-inundation mapping.</figcaption></figure>
+        <figure><a href="paper-tgrs-2026-flood.html"><img src="images/pubs/2026_tgrs_ankita.jpg" alt="Method of the divergence-guided diffusion-convolution network" loading="lazy"></a><figcaption>Method: SAR + optical fusion, forward diffusion, denoising U-Net and flood segmentation (<a href="https://doi.org/10.1109/TGRS.2026.3694397">IEEE TGRS 2026</a>).</figcaption></figure>
         <div>
           <span class="kicker">ANRF PM Early Career Research Grant · PI</span>
           <h3 style="font-size:1.4rem">PralayMap: A Divergence Guided Diffusion-Convolution Framework for Flood Inundation Mapping</h3>
@@ -46,8 +46,19 @@
         </div>
       </article>
 
+      <article class="proj wide" id="radiotherapy">
+        <figure><a href="images/projects/challenge-radiotherapy.jpg"><img src="images/projects/challenge-radiotherapy.jpg" alt="Semi-supervised dual-generator framework for tumour delineation" loading="lazy"></a><figcaption>Semi-supervised dual-generator framework: co-trained U-Net generators with pseudo-label exchange, fuzzy boundary optimization and adversarial structural guidance, validated against expert GTV/CTV contours.</figcaption></figure>
+        <div>
+          <span class="kicker">IIT (BHU) Challenge Grant, Med-Tech theme · Co-PI</span>
+          <h3 style="font-size:1.5rem">AI-Assisted Tumor Delineation for Radiotherapy Planning using Semi-Supervised Deep Learning</h3>
+          <p>Oral, breast and cervical cancers make up a large share of India's cancer burden, and manually contouring tumours on scans before radiotherapy is slow under heavy patient loads. This project builds a <strong>boundary-aware, semi-supervised segmentation framework</strong> that learns from a small set of expert-annotated scans together with large volumes of routine, unlabelled images to delineate gross tumour volume (GTV) and clinical target volume (CTV).</p>
+          <p>Two co-trained U-Net generators exchange high-confidence pseudo-labels, a fuzzy boundary-weighted loss sharpens contours, and a discriminator provides adversarial structural guidance. Models are validated with radiation oncologists at the Institute of Medical Sciences and Sir Sundarlal Hospital, BHU.</p>
+          <dl class="meta"><dt>Funder</dt><dd>Indian Institute of Technology (BHU) Varanasi, Challenge Grant (Med-Tech theme), Office of the Dean (R&amp;D)</dd><dt>PI</dt><dd>Dr. Pratik Chattopadhyay, CSE, IIT (BHU)</dd><dt>Co-PIs</dt><dd>Dr. Aparajita Khan (CSE, IIT BHU); Prof. Abhijit Mandal and Dr. Isha Jaiswal (Radiotherapy &amp; Radiation Medicine, IMS, BHU)</dd><dt>Sanctioned</dt><dd>November 2026 · 2 years</dd><dt>Amount</dt><dd>₹24 lakh</dd><dt>Lab members</dt><dd><a href="team.html">Anshita Malviya</a></dd></dl>
+        </div>
+      </article>
+
       <article class="proj" id="floodtrace">
-        <figure><img src="images/projects/floodtrace.jpg" alt="Flood map visualizations" loading="lazy"><figcaption>From noisy SAR input to the predicted flood map (FloodTrace proposal).</figcaption></figure>
+        <figure><a href="paper-tgrs-2026-flood.html"><img src="images/pubs/tgrs_fig3_results.jpg" alt="Flood detection results on Sentinel-1 patches" loading="lazy"></a><figcaption>Results: (a) Sentinel-1 input, (b) after forward diffusion, (c) denoised image, (d) ground-truth flood mask, (e) predicted flood probability, (f) final prediction (<a href="https://doi.org/10.1109/TGRS.2026.3694397">IEEE TGRS 2026</a>).</figcaption></figure>
         <div>
           <span class="kicker">IIT (BHU) Seed Grant · PI</span>
           <h3 style="font-size:1.4rem">FloodTrace: Noise-Calibrated Generalized Diffusion Model for Flood Extent Mapping using Remote Sensing</h3>
@@ -77,11 +88,15 @@
       </article>
 
       <div class="section-title" style="margin-top:40px"><h2>Consultancy Projects</h2></div>
-      <div class="project">
-        <h3>Design &amp; Development of an Artificial Intelligence Based Intelligent Flight Debrief System (AI-FDS)</h3>
-        <p>AI tools for analysing flight data to support pilot debriefing.</p>
-        <div class="meta"><span><b>Client:</b> MCSRDC, Hindustan Aeronautics Limited, Bangalore</span><span><b>Period:</b> Aug 2026 – May 2027</span><span><b>Value:</b> ₹1.63 crore</span><span><b>Role:</b> Co-PI (IIT BHU); Lead PI: Prof. Andallib Tariq, IIT Roorkee</span></div>
-      </div>
+      <article class="proj" id="ai-fds">
+        <figure><img src="images/projects/hal-fds-architecture.jpg" alt="Layered architecture of the AI-based Intelligent Flight Debrief System" loading="lazy"><figcaption>AI-FDS system architecture: acquisition, synchronization, rule- and ML-based analysis, evidence scoring, LLM-assisted debrief and visualization.</figcaption></figure>
+        <div>
+          <span class="kicker">Hindustan Aeronautics Limited · Consultancy · Co-PI</span>
+          <h3 style="font-size:1.4rem">Design &amp; Development of an Artificial Intelligence Based Intelligent Flight Debrief System (AI-FDS)</h3>
+          <p>AI-FDS turns recorded simulator sorties (flight parameters, event logs, cockpit audio and video) into an evidence-based debrief for instructors. A layered pipeline synchronizes all data streams, identifies flight phases, checks procedures, exceedances and emergency responses with rules and machine learning, analyses pilot attention and voice, and generates an <strong>LLM-assisted debrief report</strong> grounded in the flight manual and SOPs, with a visualization dashboard.</p>
+          <dl class="meta"><dt>Client</dt><dd>MCSRDC, Hindustan Aeronautics Limited, Bangalore</dd><dt>Lead PI</dt><dd>Prof. Andallib Tariq, IIT Roorkee</dd><dt>Co-PIs</dt><dd>Dr. Pradumn Pandey (IIT Roorkee), Dr. Aparajita Khan (IIT BHU)</dd><dt>Period</dt><dd>Aug 2026 – May 2027</dd><dt>Value</dt><dd>₹1.63 crore</dd></dl>
+        </div>
+      </article>
       <div class="project">
         <h3>Design &amp; Development of an Artificial Intelligence Based Automatic Training Assessment System</h3>
         <p>AI-based assessment of pilot training sorties from flight parameters.</p>
