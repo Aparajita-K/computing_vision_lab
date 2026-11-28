@@ -8,6 +8,7 @@
     ["publications.html", "Publications"],
     ["projects.html", "Projects"],
     ["teaching.html", "Teaching"],
+    ["talks.html", "Talks"],
     ["news.html", "News"],
     ["join.html", "Join Us"]
   ];
